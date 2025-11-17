@@ -1,0 +1,212 @@
+{
+  "common": {
+    "back": "Retour",
+    "nextDocs": "Suivant : Documents",
+    "nextPpa": "Suivant : Détails PPA"
+  },
+  "welcome": {
+    "title": "Votre projet d'énergie renouvelable est-il bancable ?",
+    "subtitle": "Obtenez une évaluation instantanée et basée sur les données de la stabilité des revenus de votre projet avant de parler aux prêteurs.",
+    "emailLabel": "Votre Email Professionnel",
+    "cta": "Démarrer l'Évaluation Gratuite",
+    "audience": "Pour les développeurs de projets, conseillers et investisseurs sur les marchés émergents."
+  },
+  "sidebar": {
+    "newAssessment": "Nouvelle Évaluation",
+    "recentProjects": "Projets Récents",
+    "about": "À Propos"
+  },
+  "header": {
+    "welcome": "Bienvenue sur CoreFunder",
+    "results": "Résultats de l'Évaluation"
+  },
+  "projectInfo": {
+    "title": "Informations sur le Projet",
+    "name": "Nom du Projet",
+    "country": "Pays",
+    "technology": "Technologie",
+    "capacity": "Capacité (MW)",
+    "stage": "Stade du Projet"
+  },
+  "docs": {
+    "title": "Télécharger les Documents",
+    "subtitle": "Si vous avez un Contrat d'Achat d'Électricité (PPA), veuillez le télécharger. Sinon, vous pouvez sauter cette étape et procéder à une analyse de préparation.",
+    "ppaLabel": "PPA (PDF, DOC, DOCX) - Optionnel",
+    "modelLabel": "Modèle Financier (Excel - .xlsx) - Optionnel",
+    "analyzeWithoutPpa": "Analyser sans PPA"
+  },
+  "ppa": {
+    "title": "Détails PPA & Revenus",
+    "offtakerType": "Type d'Acheteur",
+    "offtakerCredit": "Qualité de Crédit de l'Acheteur",
+    "ppaTenor": "Durée du PPA (années)",
+    "tariffCurrency": "Devise du Tarif",
+    "tariffIndexation": "Indexation du Tarif",
+    "offtakeStructure": "Structure de Vente (Take-or-Pay)",
+    "paymentSecurity": "Garantie de Paiement",
+    "paymentHistory": "Historique de Paiement de l'Acheteur",
+    "countryFx": "Risque de Change et Convertibilité Pays",
+    "calculate": "Calculer le Score"
+  },
+  "results": {
+    "project": "Projet",
+    "downloadPdf": "Télécharger le Rapport PDF",
+    "readinessScore": "Score de Préparation",
+    "revenueScore": "Score de Stabilité des Revenus",
+    "riskLevel": "Niveau de Risque",
+    "infoCompleteness": "Complétude des Informations",
+    "scoreBreakdown": "Détail du Score",
+    "strengths": "Points Forts Clés",
+    "weaknesses": "Faiblesses / Points de Vigilance",
+    "recsTitleEarly": "Prochaines Étapes Clés (Checklist)",
+    "recsTitleLate": "Avant de Parler aux Prêteurs, vous devriez :",
+    "noneIdentified": "Aucun identifié sur la base des informations fournies."
+  },
+  "pdf": {
+    "project": "Projet",
+    "country": "Pays",
+    "technology": "Technologie",
+    "date": "Date",
+    "readinessScore": "Score de Préparation",
+    "revenueScore": "Score de Stabilité des Revenus",
+    "riskLevel": "Niveau de Risque",
+    "infoCompleteness": "Complétude des Informations",
+    "footer": "Généré par CoreFunder (MVP) - À titre indicatif uniquement."
+  },
+  "riskLevel": {
+    "Low": "Faible",
+    "Moderate": "Modéré",
+    "High": "Élevé"
+  },
+  "stageTitle": {
+    "Early Stage": "Évaluation Stade Précoce",
+    "Development Stage": "Revue Stade de Développement",
+    "Late Stage / Pre-Financial Close": "Analyse de Bancabilité"
+  },
+  "subScore": {
+    "offtaker": "Acheteur",
+    "currency": "Devise",
+    "indexation": "Indexation",
+    "tenor": "Durée",
+    "security": "Garantie",
+    "structure": "Structure"
+  },
+  "technology": {
+    "Solar PV": "Solaire PV",
+    "Solar + BESS": "Solaire + Stockage"
+  },
+  "projectStage": {
+    "Early Stage": "Stade Précoce",
+    "Development Stage": "En Développement",
+    "Late Stage / Pre-Financial Close": "Stade Avancé / Pré-Clôture Fin."
+  },
+  "offtakerType": {
+    "State utility": "Compagnie nationale d'électricité",
+    "IPP": "Producteur Indépendant (IPP)",
+    "Large industrial": "Grand industriel",
+    "Commercial & Industrial (C&I)": "Commercial & Industriel (C&I)",
+    "Other": "Autre"
+  },
+  "offtakerCreditQuality": {
+    "Strong / investment grade equivalent": "Forte / équivalent 'investment grade'",
+    "Acceptable but not rated": "Acceptable mais non notée",
+    "Weak / highly leveraged": "Faible / très endettée",
+    "Unknown": "Inconnue"
+  },
+  "tariffCurrency": {
+    "Hard currency (USD/EUR)": "Devise forte (USD/EUR)",
+    "Local currency": "Devise locale",
+    "Mix": "Mixte"
+  },
+  "tariffIndexation": {
+    "Indexed to inflation": "Indexé sur l'inflation",
+    "Partially indexed": "Partiellement indexé",
+    "Not indexed": "Non indexé",
+    "Unknown": "Inconnu"
+  },
+  "offtakeStructure": {
+    "Firm take-or-pay": "Take-or-pay ferme",
+    "Partially firm / dispatchable": "Partiellement ferme / dispatchable",
+    "Mostly merchant": "Majoritairement 'merchant'",
+    "Not sure": "Non défini"
+  },
+  "paymentSecurity": {
+    "Letter of Credit": "Lettre de Crédit",
+    "Escrow account": "Compte séquestre (Escrow)",
+    "Sovereign guarantee": "Garantie souveraine",
+    "Parent guarantee": "Garantie de la maison mère",
+    "None": "Aucune",
+    "Unknown": "Inconnue"
+  },
+  "paymentHistory": {
+    "Pays on time": "Paie à l'heure",
+    "Regular delays (30–90 days)": "Retards réguliers (30–90 jours)",
+    "Severe arrears": "Arrérages importants",
+    "New offtaker / no history": "Nouvel acheteur / pas d'historique"
+  },
+  "fxRisk": {
+    "Low FX risk": "Risque de change faible",
+    "Moderate FX risk": "Risque de change modéré",
+    "High FX risk": "Risque de change élevé"
+  },
+  "flags": {
+    "localCurrencyHighFxRisk": "Un tarif en devise locale dans un pays à haut risque de change est une préoccupation majeure pour les prêteurs.",
+    "unindexedLocalCurrency": "Un tarif en devise locale non indexé expose le projet à un risque important d'inflation et de dévaluation.",
+    "noIndexation": "L'absence d'indexation des tarifs crée un décalage avec l'augmentation des coûts opérationnels au fil du temps.",
+    "noPaymentSecurity": "L'absence de mécanisme de garantie de paiement est un 'red flag' critique pour la plupart des prêteurs.",
+    "highMerchantExposure": "Une forte exposition au risque de marché ('merchant') ou un enlèvement incertain n'est généralement pas acceptable pour le financement de projet.",
+    "paymentDelays": "Un historique de retards de paiement de l'acheteur nécessitera des mesures d'atténuation solides.",
+    "severeArrears": "Des arriérés de paiement importants de la part de l'acheteur rendent le projet non bancable sans intervention majeure."
+  },
+  "strengths": {
+    "strongOfftaker": "Un acheteur solide et solvable constitue une base solide pour la bancabilité.",
+    "hardCurrency": "Un tarif en devise forte (USD/EUR) atténue considérablement le risque de change et de dévaluation.",
+    "fullIndexation": "L'indexation complète du tarif protège les revenus contre l'inflation.",
+    "longTenor": "Un PPA à long terme de {{tenor}} ans offre une excellente visibilité des revenus à long terme.",
+    "robustSecurity": "Une garantie de paiement robuste ({{security}}) offre une solide protection contre le défaut de l'acheteur.",
+    "firmToP": "Un PPA 'take-or-pay' ferme avec un acheteur fiable est un atout majeur."
+  },
+  "weaknesses": {
+    "offtakerCredit": "La qualité de crédit de l'acheteur ('{{quality}}') est une préoccupation majeure.",
+    "noIndexation": "L'absence d'indexation complète sur l'inflation expose les revenus à l'érosion dans le temps.",
+    "shortTenor": "La durée du PPA de {{tenor}} ans est probablement trop courte pour correspondre aux durées de dette standard du financement de projet.",
+    "insufficientSecurity": "La garantie de paiement actuelle ('{{security}}') est insuffisante.",
+    "poorPaymentHistory": "Le mauvais historique de paiement de l'acheteur ('{{history}}') est un risque critique.",
+    "notFirmToP": "La structure de vente n'est pas un 'take-or-pay' ferme, introduisant un risque de volume/marché."
+  },
+  "recs": {
+    "offtakerCredit": "Développer une stratégie de rehaussement de crédit pour l'acheteur, comme l'obtention d'une Garantie de Risque Partiel d'une IFD.",
+    "currencyHedging": "Explorer les options de couverture de change ou qu'une partie du tarif soit payée en devise forte pour atténuer le risque de change.",
+    "indexationClause": "Renégocier le PPA pour inclure une clause d'indexation claire et complète liée à des indices d'inflation locaux ou internationaux.",
+    "extendTenor": "Chercher à étendre la durée du PPA à au moins 15 ans pour s'aligner sur les attentes des prêteurs pour un financement à long terme.",
+    "strengthenSecurity": "Donner la priorité à la négociation d'un package de garantie de paiement plus solide, tel qu'une Lettre de Crédit (LC) ou une Garantie Souveraine.",
+    "paymentMechanism": "Mettre en place un mécanisme de paiement sécurisé comme un compte séquestre dédié pour isoler le projet des retards de paiement de l'acheteur.",
+    "clarifyOfftake": "Clarifier les garanties de dispatch et d'enlèvement dans le PPA. Si le risque de marché est inévitable, préparer une étude de marché détaillée à présenter aux prêteurs.",
+    "strongProfile": "La structure des revenus du projet semble solide. Concentrez-vous sur la finalisation de tous les autres aspects du développement du projet (permis, études techniques, contrats EPC)."
+  },
+  "earlyStage": {
+    "recs": {
+      "rec1": "Sécuriser les droits fonciers pour le site du projet et les principaux couloirs de transmission.",
+      "rec2": "Obtenir une Lettre d'Intention (LOI) ou un Mémorandum d'Entente (MOU) formel de l'acheteur cible.",
+      "rec3": "Réaliser une étude de faisabilité initiale de raccordement au réseau avec la compagnie d'électricité.",
+      "rec4": "Développer un modèle financier préliminaire pour établir la viabilité économique du projet.",
+      "rec5": "Mener une première évaluation Environnementale et Sociale (E&S) pour identifier les risques potentiels."
+    }
+  },
+  "noPpa": {
+    "weakness": "Aucun PPA ou structure de revenus définie n'a été fourni. C'est l'obstacle le plus critique pour atteindre la bancabilité.",
+    "early": {
+      "rec1": "Identifier et entamer des conversations initiales avec des acheteurs potentiels (par ex., compagnie nationale d'électricité, grands clients industriels).",
+      "rec2": "Développer une structure tarifaire cible et un prix basés sur votre modèle financier préliminaire.",
+      "rec3": "Travailler à l'obtention d'une Lettre d'Intention (LOI) ou d'un Mémorandum d'Entente (MOU) non contraignant d'un acheteur crédible.",
+      "rec4": "Analyser la solvabilité de votre ou vos acheteurs cibles.",
+      "rec5": "Sécuriser les droits fonciers et mener des études de faisabilité initiales (réseau, environnement) pour renforcer votre proposition aux acheteurs."
+    },
+    "late": {
+      "rec1": "Prioriser immédiatement la négociation d'un PPA bancable. Sans cela, les discussions de financement ne peuvent pas avancer.",
+      "rec2": "Engager des conseillers juridiques et financiers pour aider à la rédaction et à la négociation d'un PPA qui répond aux exigences des prêteurs.",
+      "rec3": "S'assurer que le PPA inclut une structure tarifaire claire, une indexation, des clauses 'take-or-pay' et une garantie de paiement adéquate.",
+      "rec4": "Si un PPA standard n'est pas possible, développer une stratégie claire pour un accord de vente alternatif et préparer une étude de marché détaillée."
+    }
+  }
+}
